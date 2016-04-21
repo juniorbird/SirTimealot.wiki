@@ -9,3 +9,4 @@ Some people like to time things with precision. These kinds of people usually li
 ## Specifications
 
 [[Wireframes]]
+[[Core Objects]]
