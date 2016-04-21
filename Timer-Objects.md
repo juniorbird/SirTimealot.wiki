@@ -19,6 +19,7 @@ This leads to the following spec:
   next: [myTimer1, myTimer2,... myTimerN], // Governs which timers will start on first run, and which will reset
   running: [myTimer1, myTimer2,... myTimerN], // Governs which timers will pause/play
 }
+```
 
 ## Timer
 
@@ -33,3 +34,4 @@ An individual timer.
   startTime: [date Date],  // When was this started? Allows us to set startTimes to past if we're not running in the foreground, but a timer should've been started
   currentTime: 12400, // How much time is left. Allows for toggling of timers individually or globally, without losing any user-generated pause time
 }
+```
